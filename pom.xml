@@ -8,7 +8,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>io.sdks</groupId>
   <artifactId>google-calendar-apimatic-sdk</artifactId>
-  <version>1.0.1</version>
+  <version>1.0.2</version>
   <packaging>jar</packaging>
   <name>Google Calendar</name>
   <description>APIMatic SDK for Google Calendar API</description>
@@ -29,6 +29,12 @@
     <developerConnection>scm:git:ssh://github.com/sdks-io/java-google-calendar-sdk.git</developerConnection>
     <url>https://github.com/sdks-io/java-google-calendar-sdk</url>
   </scm>
+  <distributionManagement>
+    <snapshotRepository>
+      <id>ossrh</id>
+      <url>https://dev.acme.org/snapshots</url>
+    </snapshotRepository>
+  </distributionManagement>
   <dependencies>
     <dependency>
       <groupId>io.apimatic</groupId>

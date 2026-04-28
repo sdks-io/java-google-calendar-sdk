@@ -13,25 +13,25 @@ Install the SDK by adding the following dependency in your project's pom.xml fil
 <dependency>
   <groupId>io.sdks</groupId>
   <artifactId>google-calendar-apimatic-sdk</artifactId>
-  <version>1.0.1</version>
+  <version>1.0.2</version>
 </dependency>
 ```
 
 You can also view the package at:
-https://central.sonatype.com/artifact/io.sdks/google-calendar-apimatic-sdk/1.0.1
+https://central.sonatype.com/artifact/io.sdks/google-calendar-apimatic-sdk/1.0.2
 
 ## Initialize the API Client
 
-**_Note:_** Documentation for the client can be found [here.](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/client.md)
+**_Note:_** Documentation for the client can be found [here.](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/client.md)
 
 The following parameters are configurable for the API Client:
 
 | Parameter | Type | Description |
 |  --- | --- | --- |
-| environment | [`Environment`](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/README.md#environments) | The API environment. <br> **Default: `Environment.PRODUCTION`** |
-| httpClientConfig | [`Consumer<HttpClientConfiguration.Builder>`](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/http-client-configuration-builder.md) | Set up Http Client Configuration instance. |
-| loggingConfig | [`Consumer<ApiLoggingConfiguration.Builder>`](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/api-logging-configuration-builder.md) | Set up Logging Configuration instance. |
-| authorizationCodeAuth | [`AuthorizationCodeAuth`](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/auth/oauth-2-authorization-code-grant.md) | The Credentials Setter for OAuth 2 Authorization Code Grant |
+| environment | [`Environment`](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/README.md#environments) | The API environment. <br> **Default: `Environment.PRODUCTION`** |
+| httpClientConfig | [`Consumer<HttpClientConfiguration.Builder>`](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/http-client-configuration-builder.md) | Set up Http Client Configuration instance. |
+| loggingConfig | [`Consumer<ApiLoggingConfiguration.Builder>`](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/api-logging-configuration-builder.md) | Set up Logging Configuration instance. |
+| authorizationCodeAuth | [`AuthorizationCodeAuth`](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/auth/oauth-2-authorization-code-grant.md) | The Credentials Setter for OAuth 2 Authorization Code Grant |
 
 The API client can be initialized as follows:
 
@@ -87,44 +87,44 @@ The SDK can be configured to use a different environment for making API calls. A
 
 This API uses the following authentication schemes.
 
-* [`oauth2 (OAuth 2 Authorization Code Grant)`](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/auth/oauth-2-authorization-code-grant.md)
+* [`oauth2 (OAuth 2 Authorization Code Grant)`](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/auth/oauth-2-authorization-code-grant.md)
 
 ## List of APIs
 
-* [Calendar List](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/controllers/calendar-list.md)
-* [Events](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/controllers/events.md)
-* [Free Busy](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/controllers/free-busy.md)
-* [Channels](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/controllers/channels.md)
+* [Calendar List](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/controllers/calendar-list.md)
+* [Events](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/controllers/events.md)
+* [Free Busy](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/controllers/free-busy.md)
+* [Channels](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/controllers/channels.md)
 
 ## SDK Infrastructure
 
 ### Configuration
 
-* [ApiLoggingConfiguration](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/api-logging-configuration.md)
-* [ApiLoggingConfiguration.Builder](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/api-logging-configuration-builder.md)
-* [ApiRequestLoggingConfiguration.Builder](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/api-request-logging-configuration-builder.md)
-* [ApiResponseLoggingConfiguration.Builder](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/api-response-logging-configuration-builder.md)
-* [Configuration Interface](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/configuration-interface.md)
-* [HttpClientConfiguration](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/http-client-configuration.md)
-* [HttpClientConfiguration.Builder](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/http-client-configuration-builder.md)
-* [HttpProxyConfiguration](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/http-proxy-configuration.md)
-* [HttpProxyConfiguration.Builder](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/http-proxy-configuration-builder.md)
+* [ApiLoggingConfiguration](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/api-logging-configuration.md)
+* [ApiLoggingConfiguration.Builder](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/api-logging-configuration-builder.md)
+* [ApiRequestLoggingConfiguration.Builder](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/api-request-logging-configuration-builder.md)
+* [ApiResponseLoggingConfiguration.Builder](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/api-response-logging-configuration-builder.md)
+* [Configuration Interface](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/configuration-interface.md)
+* [HttpClientConfiguration](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/http-client-configuration.md)
+* [HttpClientConfiguration.Builder](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/http-client-configuration-builder.md)
+* [HttpProxyConfiguration](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/http-proxy-configuration.md)
+* [HttpProxyConfiguration.Builder](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/http-proxy-configuration-builder.md)
 
 ### HTTP
 
-* [Headers](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/headers.md)
-* [HttpCallback Interface](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/http-callback-interface.md)
-* [HttpContext](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/http-context.md)
-* [HttpBodyRequest](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/http-body-request.md)
-* [HttpRequest](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/http-request.md)
-* [HttpResponse](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/http-response.md)
-* [HttpStringResponse](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/http-string-response.md)
+* [Headers](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/headers.md)
+* [HttpCallback Interface](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/http-callback-interface.md)
+* [HttpContext](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/http-context.md)
+* [HttpBodyRequest](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/http-body-request.md)
+* [HttpRequest](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/http-request.md)
+* [HttpResponse](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/http-response.md)
+* [HttpStringResponse](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/http-string-response.md)
 
 ### Utilities
 
-* [ApiException](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/api-exception.md)
-* [ApiResponse](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/api-response.md)
-* [ApiHelper](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/api-helper.md)
-* [FileWrapper](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/file-wrapper.md)
-* [DateTimeHelper](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.1/doc/date-time-helper.md)
+* [ApiException](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/api-exception.md)
+* [ApiResponse](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/api-response.md)
+* [ApiHelper](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/api-helper.md)
+* [FileWrapper](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/file-wrapper.md)
+* [DateTimeHelper](https://www.github.com/sdks-io/java-google-calendar-sdk/tree/1.0.2/doc/date-time-helper.md)
 
